@@ -1,5 +1,7 @@
 # EXP-001–003 evidence index
 
+> **EP-005 reporting correction (2026-11-30):** The older DOCX section 7 values 6.05% and 1.002× and the RMS-EWMA/CUSUM comparison are not canonical frozen evidence. The reproduced pointwise EFMW FPR is 6.1506%; +16.5 is the median paired gain (not the difference of medians); 1.129× is one environment-specific runtime observation. Do not claim universal efficiency or count the EFMW-FULL transcription as an independent replication. Preserve EXP-002's whole-run failure and EXP-003's restricted mean-drift result plus the exploratory variance-fault reversal. [Central corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
 | Record | Evidence and disposition |
 |---|---|
 | [EXP-001 frozen reconciliation](CONFIRMATORY_RECONCILIATION.md) | On 40 held-out synthetic seeds, the median paired gain over residual EWMA was **+16.5 timesteps**. Use the linked frozen inputs and per-seed outputs for this comparison. The older DOCX availability note predates the published outputs. Its section 7 RMS-EWMA/CUSUM and runtime figures remain exploratory and unverified. [EFMW-FULL](https://github.com/enuminous/EFMW-FULL/blob/df1117ebb00d7de5b89cece5af67943a6cfde9c5/README.md) preserves a historical transcription and duplicated layouts. |
